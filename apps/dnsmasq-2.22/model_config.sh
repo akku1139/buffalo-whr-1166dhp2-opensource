@@ -1,0 +1,1 @@
+/Amazon_SE_BSP_1.3.1//tools/build_tools/modelconfig.sh

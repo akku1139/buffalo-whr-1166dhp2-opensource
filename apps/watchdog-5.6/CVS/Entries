@@ -1,0 +1,36 @@
+D/suse////
+D/redhat////
+D/include////
+D/examples////
+D/src////
+D/debian////
+/.sgbuilt_user/1.1/Wed Oct 14 03:37:21 2009//
+/AUTHORS/1.1/Thu Mar 12 13:41:04 2009//
+/COPYING/1.1/Thu Mar 12 13:41:04 2009//
+/ChangeLog/1.1/Sun Mar 22 13:33:38 2009//
+/IAFA-PACKAGE/1.1/Sun Mar 22 13:34:50 2009//
+/INSTALL/1.1/Thu Mar 12 13:41:04 2009//
+/Makefile/1.1/Fri Oct  9 07:39:36 2009//
+/Makefile.am/1.1/Thu Mar 12 13:41:04 2009//
+/Makefile.in/1.1/Sun Mar 22 13:37:14 2009//
+/NEWS/1.1/Thu Mar 12 13:41:04 2009//
+/README/1.1/Thu Mar 12 13:41:04 2009//
+/README.watchdog.ipmi/1.1/Sun Mar 15 10:41:54 2009//
+/TODO/1.1/Sun Mar 22 13:35:41 2009//
+/aclocal.m4/1.1/Sun Mar 22 13:37:12 2009//
+/config.log/1.1/Fri Oct  9 05:39:49 2009//
+/config.status/1.1/Fri Oct  9 05:39:49 2009//
+/configure/1.1/Sun Mar 22 13:37:14 2009//
+/configure.in/1.1/Thu Mar 12 14:42:25 2009//
+/create_tarball.sh/1.1/Sun Mar 22 12:52:56 2009//
+/depcomp/1.1/Sun Mar 22 13:37:14 2009//
+/install-sh/1.1/Sun Mar 22 13:37:14 2009//
+/missing/1.1/Sun Mar 22 13:37:14 2009//
+/tags/1.1/Wed Oct 14 02:57:55 2009//
+/watchdog.8/1.1/Thu Mar 12 13:41:04 2009//
+/watchdog.conf/1.1/Fri Oct  9 07:19:28 2009//
+/watchdog.conf.5/1.1/Thu Mar 12 13:41:08 2009//
+/watchdog.lsm/1.1/Sun Mar 22 13:36:35 2009//
+/watchdog.sysconfig/1.1/Thu Mar 12 13:41:04 2009//
+/wd_keepalive.8/1.1/Thu Mar 12 13:41:04 2009//
+/wdg.sh/1.1/Wed Oct 14 06:21:51 2009//

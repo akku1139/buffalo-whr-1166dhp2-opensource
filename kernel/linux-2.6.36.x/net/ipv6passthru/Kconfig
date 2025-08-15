@@ -1,0 +1,3 @@
+config IPV6_PASSTHRU
+        bool "IPv6: Gemtek ipv6 passthrough"
+
